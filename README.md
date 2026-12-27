@@ -6,22 +6,16 @@ Plain HTML and CSS. There is no build step: what is in this folder is the site.
 
 GitHub Pages serves the `main` branch at https://wostling.github.io, so a push to `main` updates the live site.
 
-## Fill in a blank
+## Add to a page
 
-Every empty space has the class `blank`. Search a page for `class="blank` to find them.
+Unfinished parts are left out of this copy, so a section appears here once its text or pictures are ready.
 
-**An image.** Save it in `images/` under the name shown in the space, then replace the whole
-`<figure class="blank">…</figure>` (a `<span>` on the home page) with:
+**An image.** Save it in `images/`, then add it with its real width and height:
 
     <img src="images/drivetrain-cover.webp" alt="What the picture shows" width="1600" height="686" loading="lazy">
 
-Use the picture's real width and height. Keep other classes, such as `wide cover`, on the `<img>`.
 Leave out `loading="lazy"` for the large picture at the top of a page.
 About 1600 px wide is enough for a large image and 800 px for the rest.
-
-**Text.** Replace `<p class="blank">Add: …</p>` with `<p>Your text</p>`.
-
-**A number.** Replace `<dt class="blank">Add a number</dt>` with `<dt>14 kg</dt>`.
 
 ## Files
 
