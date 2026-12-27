@@ -26,6 +26,7 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 - `research.html`, `about.html`
 - `404.html`: shown for any address that doesn't exist
 - `images/`: a picture named `name-800.webp` is the 800 px copy of `name.webp`, which phones and small spaces load. Replace both together
+- `images/share-*.jpg`: the picture each page shows when its link is shared, 1200 x 630 px
 - `sitemap.xml`, `robots.txt`: the page list for search engines. Add new pages to the sitemap
 - `googleafd1decfbcf9d0bb.html`: proves to Google that Will owns the site. Do not remove it
 - `styles.css`: all styling, with colors at the top
