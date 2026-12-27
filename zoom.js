@@ -7,7 +7,7 @@ document.body.append(box);
 box.addEventListener('click', e => { if (e.target === box || e.target.closest('button') || !box.matches('.big')) box.close(); });
 document.addEventListener('click', e => {
   const link = e.target.closest('a.zoom');
-  if (!link || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  if (!link || !box.showModal || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
   const big = link.classList.contains('big');
   box.className = big ? 'zoombox big' : 'zoombox';
