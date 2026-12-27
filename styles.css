@@ -39,9 +39,13 @@ img{height:auto}
 .top nav{display:flex;gap:clamp(16px,3vw,32px)}
 
 /* home: opening */
-.hero{background:var(--car)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(20px,3vw,40px) clamp(28px,4vw,56px)}
-.hero h1{margin-bottom:.5em}
+.hero{background:linear-gradient(var(--car) 72%,var(--paper) 72%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,2.6vw,34px) clamp(24px,5vw,72px);align-items:end;padding-top:clamp(16px,2vw,28px)}
+.hero h1{font-size:clamp(2.1rem,1.3rem + 2.6vw,3.2rem)}
+.hero picture{grid-column:1/-1}
+.hero img{width:100%}
+
+/* chain tensioner drawing, on the drivetrain page */
 .mount svg{width:100%;height:auto;overflow:visible}
 .mount label{display:block;font-size:.95rem;margin-top:10px;line-height:1.45}
 .mount .row{display:flex;gap:16px;align-items:center}

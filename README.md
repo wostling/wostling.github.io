@@ -29,5 +29,5 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 - `drivetrain.html`, `packaging.html`, `aero.html`, `battery.html`, `chassis.html`, `cooling.html`: projects
 - `research.html`, `about.html`
 - `styles.css`: all styling, with colors at the top
-- `mount.js`: the chain tensioner drawing on the home and drivetrain pages
+- `mount.js`: the chain tensioner drawing on the drivetrain page
 - `fonts/`: Archivo, under the SIL Open Font License
