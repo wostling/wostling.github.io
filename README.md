@@ -30,4 +30,5 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 - `research.html`, `about.html`
 - `styles.css`: all styling, with colors at the top
 - `mount.js`: the chain tensioner drawing on the drivetrain page
+- `zoom.js`: opens a picture full size when clicked
 - `fonts/`: Archivo, under the SIL Open Font License
