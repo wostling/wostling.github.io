@@ -96,6 +96,10 @@ img{height:auto}
 .cg text{font-size:36px;font-weight:600;fill:var(--ink)}
 .cg .mass{fill:var(--ink);stroke:var(--car);stroke-width:4}
 .cg .lead,.cg .ground{fill:none;stroke:var(--ink);stroke-width:2}
+table{border-collapse:collapse;width:100%;margin-block:14px;font-size:.92rem;line-height:1.35;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
+tbody th{font-weight:400;color:var(--quiet)}
+td{white-space:nowrap}
 .panel{background:var(--car);padding:18px}
 /* rows of pictures that share one height, whatever their shapes */
 .shots{display:flex;flex-wrap:wrap;gap:16px}
