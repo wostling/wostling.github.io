@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chassis, EV25 and EV26 | William Ostling</title>
+<meta name="description" content="I wrote software to optimize the frame on one car, then used what it taught me to cut weight again on the next.">
+<meta property="og:title" content="Chassis, EV25 and EV26 | William Ostling">
+<meta property="og:description" content="I wrote software to optimize the frame on one car, then used what it taught me to cut weight again on the next.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top" style="background:var(--car)"><div class="wrap">
+<a class="name" href="index.html">William Ostling</a>
+<nav aria-label="Main"><a href="index.html#projects">Projects</a><a href="research.html">Research</a><a href="about.html">About</a></nav>
+</div></div>
+<main id="main">
+<header class="head"><div class="wrap"><p class="meta">EV25 and EV26, 2024–26. Structures</p><h1>Chassis</h1><p class="lead">I wrote software to optimize the frame on one car, then used what it taught me to cut weight again on the next.</p></div></header>
+<div class="wrap">
+<figure class="blank wide cover"><span>Image: EV25 and EV26 frames side by side</span><small>images/chassis-cover.webp</small></figure>
+<dl class="results"><div><dt>25%</dt><dd>lighter on EV25, with no loss of stiffness</dd></div><div><dt>15%</dt><dd>lighter again on EV26</dd></div><div><dt class="blank">Add a number</dt><dd>Stiffness or roll figure</dd></div></dl>
+<section class="part"><h2>The problem</h2><div class="step"><div><p>Torsional stiffness is the usual target for a frame, but it does not say how the car will behave in a corner.</p><p class="blank">Add: the frame you started from and what was wrong with it.</p></div><figure class="blank"><span>Photo: the earlier frame</span><small>images/chassis-before.webp</small></figure></div></section>
+<section class="part"><h2>Key decisions</h2><div class="stack">
+<div class="step"><div><h3>A better target</h3><p>I designed for load transfer and roll frequency instead, which put mass where it changed how the car drove.</p><p class="blank">Add: how you turned those into numbers a frame could be judged on.</p></div><figure class="blank"><span>Plot: roll response</span><small>images/chassis-roll.webp</small></figure></div>
+<div class="step"><div><h3>Optimization software</h3><p>My node-based tool moves the frame’s joints and tests each version, so a design round takes far less time.</p><p class="blank">Add: how it works, how long a run takes, and a code link if it can be public.</p></div><figure class="blank"><span>Screenshot: the software</span><small>images/chassis-software.webp</small></figure></div>
+<div class="step"><div><h3>EV25: frame and packaging</h3><p class="blank">Add: how the vehicle packaging shaped the EV25 frame.</p></div><figure class="blank"><span>Render: EV25 frame with components</span><small>images/chassis-ev25.webp</small></figure></div>
+<div class="step"><div><h3>EV26: taking out more</h3><p class="blank">Add: what changed for EV26 and where the 15% came from.</p></div><figure class="blank"><span>Render: EV26 frame</span><small>images/chassis-ev26.webp</small></figure></div>
+</div></section>
+<section class="part"><h2>More detail</h2><div><details><summary>Load cases</summary><p class="blank">Add: the cases you checked and the margins.</p></details><details><summary>Welding and jigging</summary><p class="blank">Add: how the frame was built and how true it came out.</p></details></div></section>
+<section class="part"><h2>Proof</h2><div class="step"><div><p class="blank">Add: the stiffness test, set against the simulation.</p></div><figure class="blank"><span>Photo: stiffness test</span><small>images/chassis-test.webp</small></figure></div></section>
+<section class="part"><h2>What I would change</h2><p class="blank">Add: two or three sentences on what you would do differently, and who you worked with.</p></section>
+</div>
+<div class="next"><a href="cooling.html"><span class="wrap">Next project<br><strong>Ducted cooling</strong></span></a></div>
+</main>
+<footer><div class="wrap">
+<p>William Ostling</p>
+<a href="mailto:William.B.Ostling@gmail.com">William.B.Ostling@gmail.com</a>
+<a href="https://theastroenthusiast.com/">Astrophotography</a>
+</div></footer>
+</body>
+</html>
