@@ -27,6 +27,8 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 
 - `index.html`: home page
 - `drivetrain.html`, `packaging.html`, `aero.html`, `battery.html`, `chassis.html`, `cooling.html`: projects
+- `rebuild.html`: the three-day rebuild before the EV26 competition
+- `drawings.html`: EV25 and EV26 engineering drawings
 - `research.html`, `about.html`
 - `styles.css`: all styling, with colors at the top
 - `mount.js`: the chain tensioner drawing on the drivetrain page
