@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Formula SAE drivetrain, EV26 | William Ostling</title>
-<meta name="description" content="A lighter, lower-drag chain drive for Columbia’s EV26 Formula SAE electric car, designed so we could make its custom parts ourselves.">
+<meta name="description" content="I designed a lighter, lower-drag chain drive for Columbia’s EV26 Formula SAE electric car, with custom parts we could make ourselves.">
 <link rel="canonical" href="https://wostling.github.io/drivetrain.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="William Ostling">
 <meta property="og:url" content="https://wostling.github.io/drivetrain.html">
 <meta property="og:title" content="Formula SAE drivetrain, EV26 | William Ostling">
-<meta property="og:description" content="A lighter, lower-drag chain drive for Columbia’s EV26 Formula SAE electric car, designed so we could make its custom parts ourselves.">
+<meta property="og:description" content="I designed a lighter, lower-drag chain drive for Columbia’s EV26 Formula SAE electric car, with custom parts we could make ourselves.">
 <meta property="og:image" content="https://wostling.github.io/images/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
 <nav aria-label="Main"><a href="index.html#projects">Projects</a><a href="research.html">Research</a><a href="about.html">About</a></nav>
 </div></div>
 <main id="main">
-<header class="head"><div class="wrap"><p class="meta">EV26, 2025–26. Powertrain</p><h1>Drivetrain</h1><p class="lead">A lighter, lower-drag chain drive, designed so we could make its custom parts ourselves.</p></div></header>
+<header class="head"><div class="wrap"><p class="meta">EV26, 2025–26. Powertrain</p><h1>Drivetrain</h1><p class="lead">I designed a lighter, lower-drag chain drive, with custom parts we could make ourselves.</p></div></header>
 <div class="wrap">
 <img class="cover" src="images/drivetrain-cover.webp" width="1445" height="722" fetchpriority="high" alt="The EV26 drivetrain installed in the bare frame, with the chain, differential and black motor visible.">
 <dl class="results"><div><dt>5.4 to 1.2 Nm</dt><dd>resistive torque, measured on jackstands</dd></div><div><dt>about 1 kW</dt><dd>of power no longer lost to drag</dd></div><div><dt>42%</dt><dd>less mass in custom parts, 10% less overall</dd></div></dl>
@@ -44,7 +44,7 @@
 </div></section>
 <section class="part"><h2>Key decisions</h2><div class="stack">
 <div class="block"><h3>Gear ratio</h3>
-<div class="text"><p>A full-car simulation in MATLAB, scored on competition points, settled on a 4.3 reduction. The deciding case was a 75 m straight.</p><p>The motor sprocket is the smallest keyed one we could buy. It keeps two to three teeth engaged and takes the motor’s full 140 Nm.</p></div>
+<div class="text"><p>I chose a 4.3 reduction with a full-car simulation in MATLAB, scored on competition points. The deciding case was a 75 m straight.</p><p>The motor sprocket is the smallest keyed one I could buy. It keeps two to three teeth engaged and takes the motor’s full 140 Nm.</p></div>
 <div class="shots"><figure style="--r:1.55"><a class="zoom" href="images/drivetrain-gear-ratio.webp"><img src="images/drivetrain-gear-ratio.webp" width="1000" height="645" loading="lazy" alt="Simulated seconds over 75 m against gear ratio, with 4.3 marked"></a><figcaption>Simulated seconds over 75 m against gear ratio, with 4.3 marked</figcaption></figure><figure style="--r:1.47"><a class="zoom" href="images/drivetrain-motor-sprocket.webp"><img src="images/drivetrain-motor-sprocket.webp" width="975" height="663" loading="lazy" alt="Stress in the motor sprocket"></a><figcaption>Stress in the motor sprocket</figcaption></figure></div></div>
 <div class="block"><h3>Chain tension</h3>
 <div class="step"><div>
@@ -69,11 +69,11 @@
 <div class="shots"><figure style="--r:1.66"><a class="zoom" href="images/drivetrain-clearance.webp"><img src="images/drivetrain-clearance.webp" width="1225" height="740" loading="lazy" alt="The half shaft passing between the suspension links, right beside the pushrod"></a><figcaption>The half shaft passing between the suspension links, right beside the pushrod</figcaption></figure><figure style="--r:1.10"><a class="zoom" href="images/drivetrain-halfshaft.webp"><img src="images/drivetrain-halfshaft.webp" width="960" height="870" loading="lazy" alt="The same corner from above, with the sprocket and differential in the frame"></a><figcaption>The same corner from above, with the sprocket and differential in the frame</figcaption></figure></div>
 <div class="shots"><figure style="--r:2.25"><a class="zoom" href="images/drivetrain-suspension.webp"><img src="images/drivetrain-suspension.webp" width="1444" height="643" loading="lazy" alt="The drivetrain and suspension from above"></a><figcaption>The drivetrain and suspension from above</figcaption></figure><figure style="--r:1.37"><a class="zoom" href="images/drivetrain-layout.webp"><img src="images/drivetrain-layout.webp" width="992" height="725" loading="lazy" alt="Early sprocket and chain layout inside the frame"></a><figcaption>Early sprocket and chain layout inside the frame</figcaption></figure></div></div>
 <div class="block"><h3>Motor shaft</h3>
-<div class="text"><p>The walls thin as the diameter grows, so stress stays even along the part. The chain and tripod joints already have about 10 degrees of play, so any shaft that does not yield is stiff enough. That let me design for stress alone.</p><p>The shaft is 303 stainless steel, which a sponsor gave us. I machined it on a <span style="white-space:nowrap">Haas Y-axis</span> lathe. It came out about 35% lighter with no loss of stiffness. Its first critical frequency is near 2,000 Hz, far above anything the drivetrain excites.</p></div>
+<div class="text"><p>The walls thin as the diameter grows, so stress stays even along the part. The chain and tripod joints already have about 10 degrees of play, so any shaft that does not yield is stiff enough. That let me design for stress alone.</p><p>The shaft is 303 stainless steel, which a sponsor donated. I machined it on a <span style="white-space:nowrap">Haas Y-axis</span> lathe. It came out about 35% lighter with no loss of stiffness. Its first critical frequency is near 2,000 Hz, far above anything the drivetrain excites.</p></div>
 <div class="shots"><figure style="--r:1.54"><a class="zoom" href="images/drivetrain-shaft-stress.webp"><img src="images/drivetrain-shaft-stress.webp" width="1030" height="671" loading="lazy" alt="Stress through the wall"></a><figcaption>Stress through the wall</figcaption></figure><figure style="--r:1.14"><a class="zoom" href="images/drivetrain-shaft-lathe.webp"><img src="images/drivetrain-shaft-lathe.webp" width="794" height="696" loading="lazy" alt="On the lathe"></a><figcaption>On the lathe</figcaption></figure></div>
 <div class="shots"><figure style="--r:1.23"><a class="zoom" href="images/drivetrain-shaft-inside.webp"><img src="images/drivetrain-shaft-inside.webp" width="813" height="660" loading="lazy" alt="The hollow flange end"></a><figcaption>The hollow flange end</figcaption></figure><figure style="--r:0.92"><a class="zoom" href="images/drivetrain-shaft-scale.webp"><img src="images/drivetrain-shaft-scale.webp" width="813" height="880" loading="lazy" alt="The finished motor shaft on a scale reading 508 grams"></a><figcaption>Finished, at 508 g</figcaption></figure></div></div>
 <div class="block"><h3>Driven sprocket</h3>
-<div class="text"><p>It carries 602 Nm, so I moved to 7075-T6 for its strength, hardness and fatigue life. It bolts to a 7075 aluminum adaptor that we bought with the splines already cut, then pocketed to save weight.</p><p>Milled features center the sprocket on the adaptor. The bolts only clamp, so their holes do not have to locate anything.</p></div>
+<div class="text"><p>It carries 602 Nm, so I moved to 7075-T6 for its strength, hardness and fatigue life. It bolts to a 7075 aluminum adaptor that I bought with the splines already cut, then pocketed to save weight.</p><p>Milled features center the sprocket on the adaptor. The bolts only clamp, so their holes do not have to locate anything.</p></div>
 <div class="shots"><figure style="--r:0.90"><a class="zoom" href="images/drivetrain-sprocket-exploded.webp"><img src="images/drivetrain-sprocket-exploded.webp" width="681" height="756" loading="lazy" alt="Sprocket, adaptor and bolts"></a><figcaption>Sprocket, adaptor and bolts</figcaption></figure><figure style="--r:1.49"><a class="zoom" href="images/drivetrain-sprocket-stress.webp"><img src="images/drivetrain-sprocket-stress.webp" width="1132" height="759" loading="lazy" alt="Stress in the sprocket"></a><figcaption>Stress in the sprocket</figcaption></figure></div>
 <div class="shots"><figure style="--r:1.35"><a class="zoom" href="images/drivetrain-adaptor-before.webp"><img src="images/drivetrain-adaptor-before.webp" width="1100" height="815" loading="lazy" alt="The adaptor as bought"></a><figcaption>The adaptor as bought</figcaption></figure><figure style="--r:1.26"><a class="zoom" href="images/drivetrain-adaptor-after.webp"><img src="images/drivetrain-adaptor-after.webp" width="1013" height="802" loading="lazy" alt="After pocketing"></a><figcaption>After pocketing</figcaption></figure></div></div>
 </div></section>
@@ -88,7 +88,7 @@
 <div class="shots"><figure style="--r:1.74"><a class="zoom" href="images/drivetrain-diff-envelope.webp"><img src="images/drivetrain-diff-envelope.webp" width="808" height="464" loading="lazy" alt="Acceleration limits for different ramp angles"></a><figcaption>Acceleration limits for different ramp angles</figcaption></figure></div></div></details>
 </div></section>
 <section class="part"><h2>Proof</h2><div class="block">
-<div class="text"><p>The drivetrain worked very well at competition. We saw no binding or excessive heat, and it was easy to adjust.</p><p>Before that, jackstand spin-up and spin-down runs measured the drag. The lower damping also exposed flaws in the control algorithms.</p><p>I traced most of the remaining play to the chain and the tripod bearings. The chain loosens from the impulse when torque reverses, as the car goes from regenerative braking to power.</p></div>
+<div class="text"><p>The drivetrain worked very well at competition. I saw no binding or excessive heat, and it was easy to adjust.</p><p>Before that, I measured the drag with spin-up and spin-down runs on jackstands. The lower damping also exposed flaws in the control algorithms.</p><p>I traced most of the remaining play to the chain and the tripod bearings. The chain loosens from the impulse when torque reverses, as the car goes from regenerative braking to power.</p></div>
 <div class="shots"><figure style="--r:1.34"><a class="zoom" href="images/drivetrain-ev26-test.webp"><img src="images/drivetrain-ev26-test.webp" width="1180" height="880" loading="lazy" alt="Two team members working on EV26 in a parking lot"></a><figcaption>An early EV26 test</figcaption></figure><figure style="--r:1.78"><a class="zoom" href="images/drivetrain-test-car.webp"><img src="images/drivetrain-test-car.webp" width="1100" height="619" loading="lazy" alt="EV26 in the parking garage"></a><figcaption>EV26 in the parking garage</figcaption></figure></div>
 <div class="shots"><figure style="--r:1.90"><a class="zoom" href="images/drivetrain-test-data.webp"><img src="images/drivetrain-test-data.webp" width="1400" height="737" loading="lazy" alt="Test data trace"></a><figcaption>Test data trace</figcaption></figure></div>
 <h3 id="snap-ring">A half shaft repair at competition</h3>
@@ -97,7 +97,7 @@
 </div></section>
 <section class="part"><h2>What I would change</h2><div class="three">
 <div><h3>Align the chain first</h3><p>I would add machined spacers so the gear can be preloaded, instead of letting it float along the shaft.</p></div>
-<div><h3>Rethink the tensioner</h3><p>We spent too much time on it and the chain still loosens quickly. It may have more adjustment than it needs. I would weigh what better tension gains against what it costs in mass.</p></div>
+<div><h3>Rethink the tensioner</h3><p>I spent too much time on it and the chain still loosens quickly. It may have more adjustment than it needs. I would weigh what better tension gains against what it costs in mass.</p></div>
 <div><h3>Chase the slop</h3><p>I would put more work into taking out play, starting with spring-loaded half shafts.</p></div>
 </div></section>
 </div>
