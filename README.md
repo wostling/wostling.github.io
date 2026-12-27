@@ -30,6 +30,8 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 - `rebuild.html`: the three-day rebuild before the EV26 competition
 - `drawings.html`: EV25 and EV26 engineering drawings
 - `research.html`, `about.html`
+- `sitemap.xml`, `robots.txt`: the page list for search engines. Add new pages to the sitemap
+- `googleafd1decfbcf9d0bb.html`: proves to Google that Will owns the site. Do not remove it
 - `styles.css`: all styling, with colors at the top
 - `mount.js`: the chain tensioner drawing on the drivetrain page
 - `zoom.js`: opens a picture full size when clicked
