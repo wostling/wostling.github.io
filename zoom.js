@@ -15,4 +15,5 @@ document.addEventListener('click', e => {
   box.querySelector('img').alt = link.querySelector('img').alt;
   box.querySelector('p').textContent = big ? 'Scroll to move around the sheet.' : link.nextElementSibling.textContent;
   box.showModal();
+  box.querySelector('div').scrollTo(0, 0);
 });
