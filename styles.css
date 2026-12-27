@@ -99,7 +99,11 @@ img{height:auto}
 .shots a{display:block;border:1px solid var(--line);cursor:zoom-in}
 .results+.shots{padding-bottom:clamp(28px,4vw,48px)}
 figcaption{font-size:.92rem;line-height:1.4;color:var(--quiet);margin-top:8px}
-.sheet{display:grid;gap:18px;padding-top:clamp(36px,5vw,64px)}
+.sheet{display:grid;gap:18px;padding-top:clamp(28px,4vw,48px)}
+.car{padding-top:clamp(36px,5vw,64px)}
+.car p{margin-top:.6em}
+.sheet+.car{margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.years+.shots{grid-column:1/-1;margin-top:20px}
 .sheet:last-child{padding-bottom:clamp(36px,5vw,64px)}
 .sheet a.zoom{display:block;border:1px solid var(--line);cursor:zoom-in}
 .sheet img{width:100%}
