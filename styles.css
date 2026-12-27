@@ -61,6 +61,9 @@ img{height:auto}
 .project img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .project h3{margin:16px 0 4px;color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
 .project:hover h3{text-decoration-thickness:3px}
+.project small{display:inline-block;margin-left:.6em;color:var(--quiet);font-size:1rem;font-weight:400;font-stretch:100%}
+.project p span{white-space:nowrap}
+.project p span:not(:last-child)::after{content:"\a0|"}
 .feature{background:var(--ink);color:#fff}
 .feature .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr) minmax(0,1.13fr);gap:clamp(20px,3vw,40px);align-items:center;padding-block:clamp(40px,6vw,80px)}
 .feature a{color:inherit}
