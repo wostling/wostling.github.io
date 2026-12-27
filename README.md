@@ -30,3 +30,8 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 - `mount.js`: the chain tensioner drawing on the drivetrain page
 - `zoom.js`: opens a picture full size when clicked
 - `fonts/`: Archivo, under the SIL Open Font License
+
+## License
+
+The MIT License covers the website's code only. The photos, renders, drawings, text and resume are not
+covered, and may not be reused without permission. See `LICENSE`.

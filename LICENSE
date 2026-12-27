@@ -1,3 +1,19 @@
+This repository holds two kinds of material, under different terms.
+
+1. The website's code is under the MIT License below. "Software" in that
+   license means only the code: the HTML markup, styles.css, mount.js and
+   zoom.js.
+
+2. Everything else is NOT under the MIT License and may not be reused without
+   permission. That covers the photographs, renders, plots, engineering
+   drawings and other files in images/, resume.pdf, and the written content
+   of the pages. Copyright (c) 2026 William Ostling, or the people and teams
+   who made them. All rights reserved.
+
+The Archivo font in fonts/ has its own license, in fonts/OFL.txt.
+
+------------------------------------------------------------------------------
+
 MIT License
 
 Copyright (c) 2026 William Ostling
