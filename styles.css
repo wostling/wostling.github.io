@@ -91,6 +91,11 @@ img{height:auto}
 .step>div{display:grid;gap:12px}
 .block{display:grid;gap:20px}
 .text{display:grid;gap:12px}
+.cg{margin:0}
+.cg svg{display:block;width:100%;height:auto;background:var(--car)}
+.cg text{font-size:36px;font-weight:600;fill:var(--ink)}
+.cg .mass{fill:var(--ink);stroke:var(--car);stroke-width:4}
+.cg .lead,.cg .ground{fill:none;stroke:var(--ink);stroke-width:2}
 .panel{background:var(--car);padding:18px}
 /* rows of pictures that share one height, whatever their shapes */
 .shots{display:flex;flex-wrap:wrap;gap:16px}
@@ -159,6 +164,7 @@ footer p{margin-right:auto;padding-block:6px}
   .part{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:640px){
+  .cg text{font-size:54px}
   .hero .wrap,.more .wrap,.feature .wrap,.step,.three,.bio,.results{grid-template-columns:minmax(0,1fr)}
   .theme{grid-template-columns:minmax(0,1fr)}
   .results{gap:20px}
