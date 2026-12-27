@@ -127,7 +127,7 @@ figcaption{font-size:.92rem;line-height:1.4;color:var(--quiet);margin-top:8px}
 details{border-top:1px solid var(--line)}
 details:last-child{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;padding-block:12px;font-weight:600}
-details>.block,details>p{margin-bottom:22px}
+details>.step,details>.block,details>p{margin-bottom:22px}
 details>.blank{margin-bottom:18px}
 .next{background:var(--car)}
 .next a{display:block;color:inherit;padding-block:clamp(26px,4vw,48px);text-decoration:none}
