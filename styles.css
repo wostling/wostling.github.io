@@ -33,7 +33,9 @@ img{height:auto}
 
 /* top bar */
 .top,.hero,.head,.next,.feature{color:#fff}
-.top :focus-visible,.hero :focus-visible,.head :focus-visible,.next :focus-visible,.next :focus-visible{outline-offset:-6px}
+/* a white focus ring where the page is dark green */
+:is(.top,.hero,.head,.feature,.next) :focus-visible,.skip:focus-visible{outline-color:#fff}
+.next :focus-visible{outline-offset:-8px}
 .top{background:var(--green)}
 .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:28px;padding-block:10px}
 .top a{color:inherit;text-decoration:none;padding-block:9px}
