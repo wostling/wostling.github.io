@@ -122,12 +122,14 @@ figcaption{font-size:.92rem;line-height:1.4;color:var(--quiet);margin-top:8px}
 .sheet a.zoom{display:block;border:1px solid var(--line);cursor:zoom-in}
 .sheet img{width:100%}
 .zoombox.big{width:96vw;max-width:none}
-.zoombox.big div{overflow:auto;max-height:calc(96dvh - var(--rest))}
+.zoombox.big div{overflow:auto;max-height:calc(var(--tall) - var(--rest))}
 .zoombox.big img{max-width:none;max-height:none;margin:0}
 .zoombox{--rest:130px;    /* height of everything but the picture, measured by zoom.js */
-  border:0;padding:12px;max-width:min(96vw,1500px);max-height:96vh;max-height:96dvh;background:var(--paper);color:var(--ink)}
+  --tall:96vh;            /* for browsers that do not know dvh */
+  border:0;padding:12px;max-width:min(96vw,1500px);max-height:var(--tall);background:var(--paper);color:var(--ink)}
+@supports (height:1dvh){.zoombox{--tall:96dvh}}
 .zoombox::backdrop{background:rgb(15 31 48/.82)}
-.zoombox img{max-height:calc(96dvh - var(--rest));width:auto;margin:auto}
+.zoombox img{max-height:calc(var(--tall) - var(--rest));width:auto;margin:auto}
 .zoombox p{margin-block:10px}
 .zoombox button{font:inherit;min-height:44px;padding:0 20px;border:1px solid var(--ink);background:none;color:inherit;cursor:pointer}
 details{border-top:1px solid var(--line)}
