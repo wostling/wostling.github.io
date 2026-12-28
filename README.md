@@ -25,7 +25,7 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 - `drawings.html`: my three EV26 engineering drawings
 - `research.html`, `about.html`
 - `404.html`: shown for any address that doesn't exist
-- `images/`: a picture named `name-800.webp` is the 800 px copy of `name.webp`, which phones and small spaces load. Replace both together
+- `images/`: `name-480.webp`, `-800`, `-1000` and `-1280` are smaller copies of `name.webp`, numbered by width in pixels. Each browser loads the one that fits. Replace them all together
 - `images/header-drawing.webp`: the top view of EV26 behind the green headers, taken from sheet 1 without its labels. Phones skip it
 - `images/share-*.jpg`: the picture each page shows when its link is shared, 1200 x 630 px
 - `favicon-48.png`, `favicon-192.png`, `apple-touch-icon.png`: the site icon, Will's photo of the galaxy M81 inside a sprocket, for browser tabs and phone home screens
