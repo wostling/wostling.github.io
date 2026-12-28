@@ -22,7 +22,7 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 - `index.html`: home page
 - `drivetrain.html`, `packaging.html`, `aero.html`, `battery.html`, `chassis.html`, `cooling.html`: projects
 - `rebuild.html`: the three-day rebuild before the EV26 competition
-- `drawings.html`: EV25 and EV26 engineering drawings
+- `drawings.html`: my three EV26 engineering drawings
 - `research.html`, `about.html`
 - `404.html`: shown for any address that doesn't exist
 - `images/`: a picture named `name-800.webp` is the 800 px copy of `name.webp`, which phones and small spaces load. Replace both together
