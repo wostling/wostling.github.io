@@ -27,7 +27,7 @@ for (const box of document.querySelectorAll('.mount')) {
       `A${FRONT.r} ${FRONT.r} 0 0 1 ${at(FRONT, FRONT.r, tilt - b)}`);
 
     // a hole lines up when its angle is a multiple of 360 / 27; angles in 216ths of a turn
-    holes.forEach((h, i) => h.classList.toggle('on', (((i * 9 - step) % 8) + 8) % 8 === 0));
+    holes.forEach((h, i) => h.classList.toggle('on', (i * 9 + step) % 8 === 0);
     out.textContent = deg.toFixed(2) + '°';
   };
 
