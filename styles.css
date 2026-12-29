@@ -65,10 +65,13 @@ img{height:auto}
 .mount output{font-weight:650;font-variant-numeric:tabular-nums;min-width:4.6em;text-align:right}
 
 /* home: the three themes */
-.theme{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3.4vw,48px);padding-block:clamp(40px,6vw,84px)}
+.theme{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3.4vw,48px);padding-block:clamp(40px,6vw,84px)}
 .theme+.theme{border-top:1px solid var(--line)}
 .head a{color:inherit}
-.theme header p{margin-top:.9em}
+/* the introduction to each theme sits on pale green, to tell it from the project links */
+.theme header{background:var(--tint);padding:clamp(18px,1.8vw,24px)}
+.theme header h2{font-size:clamp(1.5rem,1.1rem + 1vw,1.85rem)}
+.theme header p{margin-top:.8em}
 .project{color:inherit;text-decoration:none;display:block}
 .project img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .project h3{margin:16px 0 4px;color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
@@ -185,6 +188,7 @@ footer p{margin-right:auto;padding-block:6px}
 @media(max-width:860px){
   .theme{grid-template-columns:repeat(2,minmax(0,1fr))}
   .theme header{grid-column:1/-1}
+  .theme:first-child{margin-top:clamp(40px,6vw,84px);border-top:1px solid var(--line)}   /* keeps the first theme apart from the photo */
   .feature .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.feature .wrap>div{grid-column:1/-1}
   .part{grid-template-columns:minmax(0,1fr)}
 }
