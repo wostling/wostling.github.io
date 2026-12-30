@@ -26,14 +26,15 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 - `research.html`, `about.html`
 - `404.html`: shown for any address that doesn't exist
 - `images/`: `name-480.webp`, `-800`, `-1000` and `-1280` are smaller copies of `name.webp`, numbered by width in pixels. Each browser loads the one that fits. Replace them all together
-- `images/header-drawing.webp`: the top view of EV26 behind the green headers, taken from sheet 1 without its labels. Phones skip it
+- `images/header-drawing.webp`: the top view of EV26 in the green headers, taken from sheet 1 without its labels. `images/header-phone.webp` is a small copy with thicker lines for phones and tablets
 - `images/share-*.jpg`: the picture each page shows when its link is shared, 1200 x 630 px
 - `favicon-48.png`, `favicon-192.png`, `apple-touch-icon.png`: the site icon, Will's photo of the galaxy M81 inside a sprocket, for browser tabs and phone home screens
 - `sitemap.xml`, `robots.txt`: the page list for search engines. Add new pages to the sitemap
 - `googleafd1decfbcf9d0bb.html`, `BingSiteAuth.xml`: prove to Google and Bing that Will owns the site. Do not remove them
 - `styles.css`: all styling, with colors at the top
 - `mount.js`: the chain tensioner drawing on the drivetrain page
-- `zoom.js`: opens a picture full size when clicked
+- `zoom.js`: opens a picture full size when clicked, with pinch zoom for the drawings
+- `ev26-drawings.pdf`: the drawings to download. `images/ev26-sheet-*.svg` are the same sheets for the full-size view on the page
 - `fonts/`: Archivo, under the SIL Open Font License
 
 ## License
