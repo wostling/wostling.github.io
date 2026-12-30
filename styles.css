@@ -51,7 +51,8 @@ img{height:auto}
 .top nav{display:flex;gap:clamp(16px,3vw,32px)}
 
 /* home: opening */
-.hero{background:var(--green)}
+/* the green of the introduction ends partway down the photo */
+.hero{--half:170px;background:linear-gradient(var(--green),var(--green)) 0 0/100% calc(100% - var(--half)) no-repeat}
 .hero .wrap{display:grid;gap:18px;padding-top:clamp(16px,2vw,28px)}
 .hero h1{font-size:clamp(2.1rem,1.5rem + 1.5vw,2.8rem);max-width:13.5em}
 .intro{max-width:660px}
@@ -189,27 +190,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;padding-block:30px 40px}
 footer a{padding-block:6px}
 footer p{margin-right:auto;padding-block:6px}
 
-/* The top view of EV26 runs across the header and the menu, and fades to plain green behind the words.
-   Small screens have no room around the words, so they skip the picture and never load it. */
-@media(min-width:861px){
-  .drawn{--bar:66px;position:relative;isolation:isolate;margin-top:calc(-1*var(--bar))}
-  .hero.drawn{background:linear-gradient(var(--green),var(--green)) 0 0/100% calc(100% - 170px) no-repeat}   /* ends partway down the photo */
-  .drawn>.wrap{padding-top:calc(var(--bar) + clamp(24px,4vw,52px))}
-  .hero.drawn>.wrap{padding-top:calc(var(--bar) + clamp(16px,2vw,28px))}
-  .drawn::before{content:"";position:absolute;inset:0;z-index:-2;opacity:.5;background:url(images/header-drawing.webp) 50% min(0px,350px - 30.6vw)/100% auto no-repeat}
-  .hero.drawn::before{bottom:170px}
-  .top{position:relative;z-index:1;isolation:isolate;height:66px}
-  body:has(.drawn) .top{background:none}
-  .say,.hero.drawn h1{width:fit-content}
-  .say,.hero.drawn h1,.intro,.top .name,.top nav{position:relative}
-  .say::before,.hero.drawn h1::before,.intro::before,.top .name::before,.top nav::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--green);box-shadow:0 0 26px 22px var(--green)}
-  .intro::before{bottom:-30px}
-  .top .name::before,.top nav::before{inset:8px 0;box-shadow:0 0 14px 12px var(--green)}
+/* The top view of EV26, from the tail forward, sits beside the words and never behind them.
+   Its left edge follows the text column, so wider screens show more of the car. It fades out where it is cut. */
+.drawn,.drawn>.wrap{position:relative}
+.drawn::before{content:"";position:absolute;left:max(50% + 70px,4vw + 690px);right:0;top:-8px;bottom:0;opacity:.5;pointer-events:none;background:url(images/header-drawing.webp) 100% 0/auto 490px no-repeat;-webkit-mask:linear-gradient(90deg,transparent,#000 110px);mask:linear-gradient(90deg,transparent,#000 110px)}
+.say{max-width:640px}
+.say h1{max-width:11em}
+@media(max-width:1200px){
+  /* smaller screens show the roll hoop and rear suspension in the empty corner */
+  .drawn::before{--fade:7vw;inset:0 0 auto auto;width:min(33vw,96vw - 460px);height:22.4vw;background:url(images/header-phone.webp) 100% 0/33vw auto no-repeat;-webkit-mask:linear-gradient(90deg,transparent,#000 var(--fade));mask:linear-gradient(90deg,transparent,#000 var(--fade))}
+  .drawn .meta{max-width:58vw}
 }
 @media(max-width:960px){th,td{padding-right:5px}}
 @media(max-width:860px){
-  /* the green of the introduction ends halfway down the photo */
-  .hero{--half:22vw;background:linear-gradient(var(--green),var(--green)) 0 0/100% calc(100% - var(--half)) no-repeat}
+  .hero{--half:22vw}
   .theme header p{max-width:64ch}
   .feature .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
   /* a link comes after the pictures it belongs to */
@@ -220,6 +214,10 @@ footer p{margin-right:auto;padding-block:6px}
   .part{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:640px){
+  .top nav{width:100%}   /* the menu gets its own line, which leaves the corner to the drawing */
+  .drawn::before{--fade:26px;top:-110px;width:150px;height:134px;opacity:.6;background-size:251px auto;background-position:right -8px top -36px}
+  .drawn .meta{max-width:none}
+  .opening{font-size:min(2.1rem,7.9vw)}   /* one line */
   .hero{--half:28vw}
   .hero h1{font-size:1.95rem}
   .hero .lead{font-size:1.06rem}   /* keeps the button on the first screen of a phone */
@@ -230,5 +228,5 @@ footer p{margin-right:auto;padding-block:6px}
   .results{gap:20px}
   .years li{grid-template-columns:minmax(0,1fr)}.years p{grid-column:1}
 }
-@media(max-width:415px){.top nav{width:100%}}   /* the menu gets its own line, whichever font is showing */
+@media(max-width:385px){.drawn::before{width:126px;height:120px;background-size:222px auto;background-position:right -7px top -30px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project,.view svg,.go svg{transition:none}.project:hover,.project:hover .view svg,a.view:hover svg,.go:hover svg{transform:none}}
