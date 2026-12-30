@@ -21,11 +21,11 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Archivo,"Archivo Arial","Archivo Roboto",Arial,sans-serif}
-h1,h2,h3,p,ul,dl,dd,figure{margin:0}
-h1,h2,h3{line-height:1.1;font-stretch:118%;font-weight:650;text-wrap:balance}
+h1,h2,h3,h4,p,ul,dl,dd,figure{margin:0}
+h1,h2,h3,h4{line-height:1.1;font-stretch:118%;font-weight:650;text-wrap:balance}
 h1{font-size:clamp(2.1rem,1.3rem + 3vw,3.5rem);letter-spacing:-.02em}
 h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem);letter-spacing:-.01em}
-h3{font-size:1.2rem}
+h3,h4{font-size:1.2rem}
 p{max-width:64ch;text-wrap:pretty}
 a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
@@ -51,11 +51,16 @@ img{height:auto}
 .top nav{display:flex;gap:clamp(16px,3vw,32px)}
 
 /* home: opening */
-.hero{background:linear-gradient(var(--green) 72%,var(--paper) 72%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,2.6vw,34px) clamp(24px,5vw,72px);align-items:end;padding-top:clamp(16px,2vw,28px)}
-.hero h1{font-size:clamp(2.1rem,1.3rem + 2.6vw,3.2rem)}
-.hero picture{grid-column:1/-1}
+.hero{background:var(--green)}
+.hero .wrap{display:grid;gap:18px;padding-top:clamp(16px,2vw,28px)}
+.hero h1{font-size:clamp(2.1rem,1.5rem + 1.5vw,2.8rem);max-width:13.5em}
+.intro{max-width:660px}
+.hero picture{margin-top:clamp(4px,1.2vw,16px)}
 .hero img{width:100%}
+.go{display:inline-flex;align-items:center;gap:.7em;min-height:48px;margin-top:22px;padding:0 22px;background:#fff;color:var(--green);font-weight:650;text-decoration:none}
+.go svg{fill:none;stroke:currentColor;stroke-width:2;transition:transform .15s}
+.go:active{background:var(--tint)}
+.hero .go:focus-visible{outline-offset:4px}
 
 /* chain tensioner drawing, on the drivetrain page */
 .mount svg{width:100%;height:auto;overflow:visible}
@@ -64,33 +69,45 @@ img{height:auto}
 .mount input{flex:1;height:44px;margin:0;accent-color:var(--ink);cursor:pointer}
 .mount output{font-weight:650;font-variant-numeric:tabular-nums;min-width:4.6em;text-align:right}
 
-/* home: the three themes */
-.theme{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3.4vw,48px);padding-block:clamp(40px,6vw,84px)}
-.theme+.theme{border-top:1px solid var(--line)}
+/* home: the portfolio is one dark green section, which holds a pale green block for each theme, which holds white project cards.
+   --side is the space outside a block and --in the space inside it, so that words and pictures keep the page's own margins */
+#projects{--in:clamp(10px,2vw,28px);--side:max(clamp(8px,2vw,28px),50% - 620px - var(--in));margin-top:clamp(44px,5vw,72px);padding:0 var(--side) clamp(8px,2vw,28px);background:var(--green)}
+.opening{padding:clamp(40px,4.5vw,64px) var(--in) clamp(26px,2.6vw,36px);color:#fff;font-size:clamp(2.1rem,1.3rem + 2.6vw,3.2rem)}
+.theme{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,2.4vw,32px) clamp(24px,2vw,28px);padding:clamp(26px,2.6vw,36px) var(--in) var(--in);background:var(--tint)}
+.theme+.theme{margin-top:clamp(16px,2vw,28px)}
+.theme header{grid-column:1/-1}
+.theme header p{max-width:none;margin-top:10px}   /* one line on a laptop */
+.theme header h3{font-size:clamp(1.6rem,1.1rem + 1vw,1.95rem)}
 .head a{color:inherit}
-/* the introduction to each theme sits on pale green, to tell it from the project links */
-.theme header{background:var(--tint);padding:clamp(18px,1.8vw,24px)}
-.theme header h2{font-size:clamp(1.5rem,1.1rem + 1vw,1.85rem)}
-.theme header p{margin-top:.8em}
-.project{color:inherit;text-decoration:none;display:block}
+.project{color:inherit;text-decoration:none;display:flex;flex-direction:column;border:1px solid #a9bab2;background:var(--paper);transition:transform .15s,box-shadow .15s}
 .project img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.project h3{margin:16px 0 4px;color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
-.project:hover h3{text-decoration-thickness:3px}
+.project h4{margin:16px 18px 4px;color:var(--link)}
+.project p{margin-inline:18px}
+.view{display:flex;align-items:center;gap:.55em;color:var(--link);font-weight:650;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.view svg{fill:none;stroke:currentColor;stroke-width:2;transition:transform .15s}
+.project .view{margin-top:auto;padding:14px 18px 16px}
+a.view{width:fit-content;margin-top:8px;padding-block:10px}
+/* the pictures and words beside a link open it too, as they do on a project card */
+:is(.feature,.blueprint) .wrap,.more .wrap>div{position:relative}
+a.view::after{content:"";position:absolute;inset:0}
+.project:active{background:var(--line)}
+@media(hover:hover){
+  .project:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgb(27 53 43/.18)}
+  .project:hover .view svg,a.view:hover svg{transform:translateX(5px)}
+  .go:hover svg{transform:translateY(4px)}
+}
 .project small{display:inline-block;margin-left:.6em;color:var(--quiet);font-size:1rem;font-weight:400;font-stretch:100%}
 .project p span{white-space:nowrap}
 .project p span:not(:last-child)::after{content:"\a0|"}
-.feature{background:var(--green)}
+.feature{margin-top:clamp(44px,5vw,72px);background:var(--green)}
 .feature .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr) minmax(0,1.13fr);gap:clamp(20px,3vw,40px);align-items:center;padding-block:clamp(40px,6vw,80px)}
-.feature a{color:inherit}
-.feature p{margin-top:1em}
+.feature .view{color:inherit}
+:is(.feature,.blueprint,.more) p{margin-top:14px}
 .feature img{width:100%;height:100%;object-fit:cover}
 .blueprint{background:var(--tint)}
 .blueprint .wrap{display:grid;gap:clamp(8px,2vw,24px);padding-block:clamp(36px,5vw,68px)}
-.blueprint a{color:inherit}
 .blueprint img{width:100%}
 .more .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);padding-block:clamp(36px,5vw,68px)}
-.more p{margin-top:.6em}
-.more a{color:inherit}
 
 /* project, research and about pages */
 .head{background:var(--green)}
@@ -107,9 +124,12 @@ img{height:auto}
 .part h2{font-size:1.45rem}
 .stack{display:grid;gap:clamp(32px,4vw,52px)}
 .step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(20px,3vw,40px);align-items:start}
-.step>div{display:grid;gap:12px}
+.step>div{display:grid;gap:14px}
 .block{display:grid;gap:20px}
-.text{display:grid;gap:12px}
+.text{display:grid;gap:14px}
+.block>p+p{margin-top:-6px}
+.block>h3+*{margin-top:-10px}
+:is(.step>div,.text)>h3+p{margin-top:-4px}
 .cg{margin:0}
 .cg svg{display:block;width:100%;height:auto;background:var(--tint)}
 .cg text{font-size:36px;font-weight:600;fill:var(--ink)}
@@ -151,6 +171,7 @@ details{border-top:1px solid var(--line)}
 details:last-child{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;padding-block:12px;font-weight:600}
 details>.step,details>.block,details>p{margin-bottom:22px}
+details>p+p{margin-top:-8px}
 .next{background:var(--green)}
 .next a{display:block;color:inherit;padding-block:clamp(26px,4vw,48px);text-decoration:none}
 .next span{display:block}
@@ -160,7 +181,7 @@ details>.step,details>.block,details>p{margin-bottom:22px}
 .years b{font-stretch:118%;font-weight:650}
 .years p{grid-column:2}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px)}
-.three p{margin-top:.5em}
+.three p{margin-top:10px}
 .facts{display:grid;gap:12px;padding-left:1.1em}
 .bio{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
 
@@ -172,34 +193,42 @@ footer p{margin-right:auto;padding-block:6px}
    Small screens have no room around the words, so they skip the picture and never load it. */
 @media(min-width:861px){
   .drawn{--bar:66px;position:relative;isolation:isolate;margin-top:calc(-1*var(--bar))}
-  .hero.drawn{background:linear-gradient(var(--green),var(--green)) 0 0/100% calc(100% - 170px) no-repeat}
+  .hero.drawn{background:linear-gradient(var(--green),var(--green)) 0 0/100% calc(100% - 170px) no-repeat}   /* ends partway down the photo */
   .drawn>.wrap{padding-top:calc(var(--bar) + clamp(24px,4vw,52px))}
   .hero.drawn>.wrap{padding-top:calc(var(--bar) + clamp(16px,2vw,28px))}
   .drawn::before{content:"";position:absolute;inset:0;z-index:-2;opacity:.5;background:url(images/header-drawing.webp) 50% min(0px,350px - 30.6vw)/100% auto no-repeat}
   .hero.drawn::before{bottom:170px}
   .top{position:relative;z-index:1;isolation:isolate;height:66px}
   body:has(.drawn) .top{background:none}
-  .say{width:fit-content}
-  .say,.hero.drawn h1,.hero.drawn .lead,.top .name,.top nav{position:relative}
-  .say::before,.hero.drawn h1::before,.hero.drawn .lead::before,.top .name::before,.top nav::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--green);box-shadow:0 0 26px 22px var(--green)}
+  .say,.hero.drawn h1{width:fit-content}
+  .say,.hero.drawn h1,.intro,.top .name,.top nav{position:relative}
+  .say::before,.hero.drawn h1::before,.intro::before,.top .name::before,.top nav::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--green);box-shadow:0 0 26px 22px var(--green)}
+  .intro::before{bottom:-30px}
   .top .name::before,.top nav::before{inset:8px 0;box-shadow:0 0 14px 12px var(--green)}
 }
 @media(max-width:960px){th,td{padding-right:5px}}
 @media(max-width:860px){
-  .theme{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .theme header{grid-column:1/-1}
-  .theme:first-child{margin-top:clamp(40px,6vw,84px);border-top:1px solid var(--line)}   /* keeps the first theme apart from the photo */
-  .feature .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.feature .wrap>div{grid-column:1/-1}
+  /* the green of the introduction ends halfway down the photo */
+  .hero{--half:22vw;background:linear-gradient(var(--green),var(--green)) 0 0/100% calc(100% - var(--half)) no-repeat}
+  .theme header p{max-width:64ch}
+  .feature .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  /* a link comes after the pictures it belongs to */
+  :is(.feature,.blueprint) .wrap>div{display:contents}.feature :is(h2,p,.view){grid-column:1/-1}
+  :is(.feature,.blueprint) .wrap{gap:20px}
+  :is(.feature,.blueprint) p{margin-top:-6px}
+  :is(.feature,.blueprint) .view{order:1;margin-top:-6px}
   .part{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:640px){
+  .hero{--half:28vw}
+  .hero h1{font-size:1.95rem}
+  .hero .lead{font-size:1.06rem}   /* keeps the button on the first screen of a phone */
   .cg text{font-size:54px}
   .shots.concepts{grid-template-columns:minmax(0,1fr)}
-  .hero .wrap,.more .wrap,.feature .wrap,.step,.three,.bio,.results{grid-template-columns:minmax(0,1fr)}
+  .more .wrap,.feature .wrap,.step,.three,.bio,.results{grid-template-columns:minmax(0,1fr)}
   .theme{grid-template-columns:minmax(0,1fr)}
   .results{gap:20px}
-  .feature .wrap>div{grid-column:auto}
   .years li{grid-template-columns:minmax(0,1fr)}.years p{grid-column:1}
 }
 @media(max-width:415px){.top nav{width:100%}}   /* the menu gets its own line, whichever font is showing */
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project,.view svg,.go svg{transition:none}.project:hover,.project:hover .view svg,a.view:hover svg,.go:hover svg{transform:none}}
