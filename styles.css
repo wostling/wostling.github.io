@@ -99,6 +99,7 @@ a.view::after{content:"";position:absolute;inset:0}
 }
 .project small{display:inline-block;margin-left:.6em;color:var(--quiet);font-size:1rem;font-weight:400;font-stretch:100%}
 .project p span{white-space:nowrap}
+@media(max-width:480px){.project p span{white-space:normal}}   /* so that enlarged text still fits a phone */
 .project p span:not(:last-child)::after{content:"\a0|"}
 .feature{margin-top:clamp(44px,5vw,72px);background:var(--green)}
 .feature .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr) minmax(0,1.13fr);gap:clamp(20px,3vw,40px);align-items:center;padding-block:clamp(40px,6vw,80px)}
@@ -140,6 +141,9 @@ table{border-collapse:collapse;width:100%;margin-block:14px;font-size:.92rem;lin
 th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
 tbody th{font-weight:400;color:var(--quiet)}
 td{white-space:nowrap}
+.wide{overflow-x:auto}   /* a table wider than the screen scrolls by itself */
+body{overflow-wrap:break-word}
+a[href^="mailto:"]{overflow-wrap:anywhere}
 .panel{background:var(--tint);padding:18px}
 /* rows of pictures that share one height, whatever their shapes */
 .shots{display:flex;flex-wrap:wrap;gap:16px}

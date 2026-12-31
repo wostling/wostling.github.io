@@ -1,8 +1,8 @@
 // Opens a picture full size when it is clicked. Without this, the link opens the image file.
 // A link with the class "big" opens at actual size, and can be zoomed, moved around and downloaded, for drawings with small text.
 const box = document.createElement('dialog');
-box.setAttribute('aria-label', 'Full size picture');
-box.innerHTML = '<div tabindex="0"><img alt="" decoding="sync" draggable="false"></div><p></p><button type="button" autofocus>Close</button> <button type="button" data-zoom=".6667" aria-label="Zoom out">−</button> <button type="button" data-zoom="1.5" aria-label="Zoom in">+</button> <a class="save" href="ev26-drawings.pdf" download>Download PDF</a>';
+box.setAttribute('aria-describedby', 'zoom-caption');
+box.innerHTML = '<div tabindex="0"><img alt="" decoding="sync" draggable="false"></div><p id="zoom-caption"></p><button type="button" autofocus>Close</button> <button type="button" data-zoom=".6667" aria-label="Zoom out">−</button> <button type="button" data-zoom="1.5" aria-label="Zoom in">+</button> <a class="save" href="ev26-drawings.pdf" download>Download PDF</a>';
 document.body.append(box);
 const view = box.querySelector('div'), picture = box.querySelector('img'), caption = box.querySelector('p');
 
@@ -83,6 +83,7 @@ document.addEventListener('click', e => {
   picture.style.width = '';
   picture.src = link.href;
   picture.alt = link.querySelector('img').alt;
+  box.setAttribute('aria-label', picture.alt || 'Full size picture');
   caption.textContent = drawing ? 'Pinch or use the buttons to zoom. Scroll or drag to move around.' : link.nextElementSibling?.textContent ?? '';
   box.showModal();
   view.scrollTo(0, 0);
