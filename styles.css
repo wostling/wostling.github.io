@@ -236,3 +236,10 @@ footer p{margin-right:auto;padding-block:6px}
 }
 @media(max-width:385px){.drawn::before{width:126px;height:120px;background-size:222px auto;background-position:right -7px top -30px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project,.view svg,.go svg{transition:none}.project:hover,.project:hover .view svg,a.view:hover svg,.go:hover svg{transform:none}}
+
+/* the page for addresses that do not exist */
+.lost .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,400px);gap:clamp(24px,5vw,72px);align-items:center}
+.lost .go~p{margin-top:16px}
+.lost img{display:block;width:100%;height:auto;aspect-ratio:5/6;object-fit:cover}
+.lost figcaption{margin-top:8px;color:#fff}
+@media(max-width:760px){.lost .wrap{grid-template-columns:minmax(0,1fr)}.lost img{aspect-ratio:1}}
