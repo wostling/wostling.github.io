@@ -35,7 +35,7 @@ About 1600 px wide is enough for a large image and 800 px for the rest.
 - `mount.js`: the chain tensioner drawing on the drivetrain page
 - `zoom.js`: opens a picture full size when clicked, with pinch zoom for the drawings
 - `ev26-drawings.pdf`: the drawings to download. `images/ev26-sheet-*.svg` are the same sheets for the full-size view on the page
-- `fonts/`: Archivo, under the SIL Open Font License
+- `fonts/`: Inter, under the SIL Open Font License, cut down to the characters and weights the site uses
 
 ## License
 
